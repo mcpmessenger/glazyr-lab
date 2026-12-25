@@ -1,0 +1,1 @@
+Go to https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array and report: what Array.prototype.at() returns for a negative index, and the exact syntax line shown for it. Use only the glazyr MCP tools for all web browsing. Do not use the built-in browser or web tools.

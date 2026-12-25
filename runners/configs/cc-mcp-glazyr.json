@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "glazyr": {
+      "type": "stdio",
+      "command": "wsl.exe",
+      "args": [
+        "-d", "<WSL_DISTRO>", "-u", "root", "--",
+        "env", "GLAZYR_HOME=<GLAZYR_HOME>", "HOME=<LAB_HOME>",
+        "npx", "-y", "@glazyr/mcp@0.3.9"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"mcpServers":{"glazyr":{"args":["-d","<WSL_DISTRO>","-u","root","--","env","GLAZYR_HOME=<GLAZYR_HOME>","HOME=<LAB_HOME>","node","<GLAZYR_REPO>/launcher.js"],"command":"wsl.exe"}}}

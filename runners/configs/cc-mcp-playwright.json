@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "<LAB_DIR>\\pw-mcp-app\\node_modules\\@playwright\\mcp\\cli.js",
+        "--headless",
+        "--isolated",
+        "--browser", "chrome",
+        "--output-dir", "<LAB_DIR>\\runs-039-claudecode\\pw-output"
+      ]
+    }
+  }
+}

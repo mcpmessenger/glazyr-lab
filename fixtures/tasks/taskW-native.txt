@@ -1,0 +1,1 @@
+Go to https://example.com and report the page's main heading. Use only your built-in browser tool for all web browsing. Do not use any glazyr tools.

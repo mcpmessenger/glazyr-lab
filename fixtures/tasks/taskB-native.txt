@@ -1,0 +1,1 @@
+Go to https://en.wikipedia.org/wiki/List_of_best-selling_video_games and report: the #1, #2 and #3 best-selling games, each one's sales figure as listed, and the publisher of the #1 game. Use only your built-in browser tool for all web browsing. Do not use any glazyr tools.

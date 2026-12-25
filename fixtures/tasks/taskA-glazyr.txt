@@ -1,0 +1,1 @@
+Go to https://news.ycombinator.com, find the current top story, open it, and report its title, its points count, and the text of its first comment. Use only the glazyr MCP tools for all web browsing. Do not use the built-in browser or web tools.

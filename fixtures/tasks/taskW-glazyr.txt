@@ -1,0 +1,1 @@
+Go to https://example.com and report the page's main heading. Use only the glazyr MCP tools for all web browsing. Do not use the built-in browser or web tools.

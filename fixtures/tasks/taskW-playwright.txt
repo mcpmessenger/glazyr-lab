@@ -1,0 +1,1 @@
+Go to https://example.com and report the page's main heading. Use only the Playwright MCP tools for all web browsing. Do not use any other browser or web tools.
