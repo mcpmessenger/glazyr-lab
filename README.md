@@ -27,6 +27,11 @@ Four frozen tasks, run in each roster harness against each browser stack under t
 
 Scoring reports **both** calls and tokens, median of 3 runs, and grades correctness against locked answer keys. A stack that trades calls for tokens (or the reverse) shows up in the numbers. See `scoring/SCORING.md`.
 
+## Boards
+
+- **Board #1 — Dec 26, 2026 (current board):** the OpenRouter top-10 roster snapshotted at board time, four fixtures, three stacks (Glazyr 0.4.0 / Playwright MCP / native), DeepSeek V4 Flash driving every cell, median of 3, 204 runs. Glazyr won 21 of its 23 head-to-head cells against Playwright MCP; the two losses are on the board, published as losses. Board: [`results/board-1.md`](results/board-1.md) · Data: [`results/board-1.csv`](results/board-1.csv) · Report: [`results/board-1-report.md`](results/board-1-report.md)
+- **Seed board:** the verified board that motivated this repo — see below.
+
 ## Seed results
 
 `results/` ships with the verified board that motivated this repo:
