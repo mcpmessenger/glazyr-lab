@@ -27,49 +27,51 @@ Roster = OpenRouter Apps & Agents top 10, snapshotted 2026-12-26T08:19–08:21Z 
 
 ## Medians, tokens per correctly completed task
 
+Harnesses are ordered by mean Glazyr tokens across the four fixtures, cheapest first.
+
 ### Fixture A — Hacker News top story
 
 | Harness | Glazyr 0.4.0 | Playwright MCP | Native |
 |---|---:|---:|---:|
 | Pi | 39,758 | 88,926 | 302,894 |
-| Codex | 90,900 | 81,451 | not runnable † |
-| Kilo Code | 147,396 | 362,046 (2/3) | 138,202 |
-| Claude Code | 103,327 | 264,075 | 56,271 (1/3) |
-| OpenClaw | 48,704 | 83,142 | 74,385 |
 | Hermes Agent | 65,226 | 324,796 (1/3) | 54,756 |
+| OpenClaw | 48,704 | 83,142 | 74,385 |
+| Codex | 90,900 | 81,451 | not runnable † |
+| Claude Code | 103,327 | 264,075 | 56,271 (1/3) |
+| Kilo Code | 147,396 | 362,046 (2/3) | 138,202 |
 
 ### Fixture B — best-selling video games
 
 | Harness | Glazyr 0.4.0 | Playwright MCP | Native |
 |---|---:|---:|---:|
 | Pi | 20,610 | 73,312 | 103,467 |
-| Codex | 41,491 | 125,196 | not runnable † |
-| Kilo Code | 37,127 | 145,708 | 47,367 |
-| Claude Code | 61,706 | 149,520 (2/3) | 42,289 |
-| OpenClaw | 24,332 | 83,414 | 45,392 |
 | Hermes Agent | 21,092 (2/3) | 321,566 | 28,685 |
+| OpenClaw | 24,332 | 83,414 | 45,392 |
+| Codex | 41,491 | 125,196 | not runnable † |
+| Claude Code | 61,706 | 149,520 (2/3) | 42,289 |
+| Kilo Code | 37,127 | 145,708 | 47,367 |
 
 ### Fixture C — MDN Array.prototype.at
 
 | Harness | Glazyr 0.4.0 | Playwright MCP | Native |
 |---|---:|---:|---:|
 | Pi | 33,545 | 79,214 | 42,255 |
-| Codex | 85,567 | 113,424 | not runnable † |
-| Kilo Code | 198,638 | 177,798 | 76,062 (2/3) |
-| Claude Code | 107,412 (2/3) | 292,829 | 56,911 (2/3) |
-| OpenClaw | 42,710 | 86,378 | 122,102 |
 | Hermes Agent | no valid runs ‡ | no valid runs ‡ | 119,038 (2/3) |
+| OpenClaw | 42,710 | 86,378 | 122,102 |
+| Codex | 85,567 | 113,424 | not runnable † |
+| Claude Code | 107,412 (2/3) | 292,829 | 56,911 (2/3) |
+| Kilo Code | 198,638 | 177,798 | 76,062 (2/3) |
 
 ### Fixture D — httpbin order form
 
 | Harness | Glazyr 0.4.0 | Playwright MCP | Native |
 |---|---:|---:|---:|
 | Pi | 51,322 | 117,134 | 7,688 |
-| Codex | 113,735 | 137,189 | not runnable † |
-| Kilo Code | 136,379 | 222,215 | 102,758 |
-| Claude Code | 153,246 | 203,514 | 74,256 |
-| OpenClaw | 81,859 | 109,903 | 323,545 |
 | Hermes Agent | 39,641 (2/3) | 75,079 | 106,660 |
+| OpenClaw | 81,859 | 109,903 | 323,545 |
+| Codex | 113,735 | 137,189 | not runnable † |
+| Claude Code | 153,246 | 203,514 | 74,256 |
+| Kilo Code | 136,379 | 222,215 | 102,758 |
 
 † Codex native is not runnable through the metered route: Codex's hosted web-search tool is never served via the OpenRouter custom-provider route (pilot: 9 attempts, 3 configs, 0 tool calls), so no native Codex cell exists. Recorded as a route limitation, never as a number.
 
