@@ -40,7 +40,7 @@ Results publish as measured — good or bad. A rig failure is labeled a rig fail
 
 - **Founding price: $299 per run** (one version of one harness/stack, all four fixtures) — first two runs only, then **$499**.
 - **Turnaround:** 5 business days from payment and receiving your config.
-- **Book:** [glazyr.com/lab](https://glazyr.com/lab#lab-verified) — the booking button lives in the Lab Verified section of the boards page.
+- **Book:** [Book a Lab Verified run](https://buy.stripe.com/bJe5kw8N76EOcLg47y7Vm03) — Stripe checkout, founding price $299 (details on the [boards page](https://glazyr.com/lab#lab-verified)).
 
 ## Seed results
 
