@@ -32,6 +32,16 @@ Scoring reports **both** calls and tokens, median of 3 runs, and grades correctn
 - **Board #1 — Dec 26, 2026 (current board):** the OpenRouter top-10 roster snapshotted at board time, four fixtures, three stacks (Glazyr 0.4.0 / Playwright MCP / native), DeepSeek V4 Flash driving every cell, median of 3, 204 runs. Glazyr won 21 of its 23 head-to-head cells against Playwright MCP; the two losses are on the board, published as losses. Board: [`results/board-1.md`](results/board-1.md) · Data: [`results/board-1.csv`](results/board-1.csv) · Report: [`results/board-1-report.md`](results/board-1-report.md)
 - **Seed board:** the verified board that motivated this repo — see below.
 
+## Lab Verified
+
+The Lab's paid run. We run **your** harness or browser stack — your version, your config — on the frozen fixtures above, under the identical method as Board #1 (median of 3, tokens metered from the OpenRouter router record, graded against the locked keys), and publish your cell row on the next board marked **Lab Verified**, with the run date and version. You also get the full per-run CSV and a verification receipt (method, metering source, ground-truth snapshots, any invalid or rig-failure annotations).
+
+Results publish as measured — good or bad. A rig failure is labeled a rig failure, never a score, and no number is ever published without a real metered run. You see your data before it posts and may withdraw before publication, but not edit it.
+
+- **Founding price: $299 per run** (one version of one harness/stack, all four fixtures) — first two runs only, then **$499**.
+- **Turnaround:** 5 business days from payment and receiving your config.
+- **Book:** [glazyr.com/lab](https://glazyr.com/lab#lab-verified) — the booking button lives in the Lab Verified section of the boards page.
+
 ## Seed results
 
 `results/` ships with the verified board that motivated this repo:
