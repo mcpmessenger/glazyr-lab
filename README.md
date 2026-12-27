@@ -30,6 +30,7 @@ Scoring reports **both** calls and tokens, median of 3 runs, and grades correctn
 ## Boards
 
 - **Board #1 — Dec 26, 2026 (current board):** the OpenRouter top-10 roster snapshotted at board time, four fixtures, three stacks (Glazyr 0.4.0 / Playwright MCP / native), DeepSeek V4 Flash driving every cell, median of 3, 204 runs. Glazyr won 21 of its 23 head-to-head cells against Playwright MCP; the two losses are on the board, published as losses. Board: [`results/board-1.md`](results/board-1.md) · Data: [`results/board-1.csv`](results/board-1.csv) · Report: [`results/board-1-report.md`](results/board-1-report.md)
+- **v2 addendum - Dec 26, 2026:** Fixture E (a real messy recipe page; key frozen before the runs, verified byte-identical after), the Fixture I controlled arm (a practice site), and the first Cloudflare reachability probe, run with Board #1's six harnesses and three stacks. Glazyr won 4 of 5 Fixture E head-to-heads against Playwright MCP and lost the controlled arm 5 of 6 - both published. Addendum: [`results/v2-addendum.md`](results/v2-addendum.md) · Data: [`results/v2.csv`](results/v2.csv) · Report: [`results/v2-report.md`](results/v2-report.md)
 - **Seed board:** the verified board that motivated this repo — see below.
 
 ## Lab Verified

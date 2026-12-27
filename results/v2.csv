@@ -1,0 +1,37 @@
+harness,task,stack,median_tokens,runs,passed,all_correct,run_tokens,median_tools,date,driver_model,fixture_version,metering,note
+Pi,E,glazyr-0.4.0,44504,3,3/3,yes,44504;27428;70285,7,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Pi,E,playwright-mcp,322637,3,3/3,yes,213289;688329;322637,26,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Pi,E,native,158559,3,3/3,yes,158559;165997;73071,10,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Codex,E,glazyr-0.4.0,,2,0/2,no,0;2931816;not-run,,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,"cell failed: two runaway runs (0 tokens recorded / 2,931,816); third run not attempted per the two-runaway rule"
+Codex,E,playwright-mcp,247055,3,3/3,yes,203529;247055;305183,12,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Codex,E,native,,0,0/0,no,not-run;not-run;not-run,,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,not runnable: Codex hosted web-search tool is never served via the OpenRouter route (Board #1 precedent)
+Kilo Code,E,glazyr-0.4.0,119578,3,3/3,yes,119578;127700;45035,4,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Kilo Code,E,playwright-mcp,74429,3,3/3,yes,352288;74429;74413,2,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Kilo Code,E,native,39526,3,3/3,yes,47225;39240;39526,1,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Claude Code,E,glazyr-0.4.0,125766,3,3/3,yes,103680;159887;125766,5,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Claude Code,E,playwright-mcp,175903,3,2/3,no,199051;152755;164139,13.5,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Claude Code,E,native,42293,3,3/3,yes,42293;42018;58500,2,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+OpenClaw,E,glazyr-0.4.0,76296,3,3/3,yes,45738;76296;137921,5,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+OpenClaw,E,playwright-mcp,132180,3,3/3,yes,132180;1017323;82014,5,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+OpenClaw,E,native,68981,3,3/3,yes,82442;57592;68981,3,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Hermes Agent,E,glazyr-0.4.0,85281,3,3/3,yes,50806;106288;85281,14,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Hermes Agent,E,playwright-mcp,202552.5,3,2/3,no,1578;131797;273308,25,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,"one run invalid: driver emitted pseudo-tool-call text, no stack tool fired (1,578 tokens, preserved)"
+Hermes Agent,E,native,74393,3,3/3,yes,42929;74393;125295,7,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Pi,I,glazyr-0.4.0,82264,3,3/3,yes,76127;82264;213969,27,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Pi,I,playwright-mcp,113731,3,3/3,yes,113731;150327;78992,33,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Pi,I,native,53822,3,3/3,yes,53822;107373;12190,12,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Codex,I,glazyr-0.4.0,615043.5,3,2/3,no,134898;1095189;968735,31,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Codex,I,playwright-mcp,99923,3,3/3,yes,99923;69118;161697,9,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Codex,I,native,,0,0/0,no,not-run;not-run;not-run,,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,not runnable: Codex hosted web-search tool is never served via the OpenRouter route (Board #1 precedent)
+Kilo Code,I,glazyr-0.4.0,487306,3,2/3,no,196212;1616880;778400,21.5,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Kilo Code,I,playwright-mcp,218774,3,3/3,yes,198662;218774;334691,9,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Kilo Code,I,native,,3,0/3,no,1756210;16116;15875,,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,"no valid correct runs: two runs had no built-in browsing evidence; one valid run (1,756,210 tokens) answered wrong"
+Claude Code,I,glazyr-0.4.0,259322,3,1/3,no,259322;0;2346183,14,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,"two runs invalid: runaway (0 tokens recorded / 2,346,183); median is the single correct run"
+Claude Code,I,playwright-mcp,195122,3,3/3,yes,195122;247185;181148,11,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Claude Code,I,native,114981,3,2/3,no,89868;120481;109481,7,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+OpenClaw,I,glazyr-0.4.0,455317.5,3,2/3,no,107383;803252;2418325,8,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,"one run invalid: runaway (2,418,325 tokens, preserved)"
+OpenClaw,I,playwright-mcp,200419,3,3/3,yes,202035;200419;149083,8,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+OpenClaw,I,native,189386,3,3/3,yes,189386;184910;355660,4,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
+Hermes Agent,I,glazyr-0.4.0,97144,3,1/3,no,1241;97144;618470,12,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,"one run invalid: no stack tool call (1,241 tokens, preserved)"
+Hermes Agent,I,playwright-mcp,81975.5,3,2/3,no,1873;83044;80907,13,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,"one run invalid: no stack tool call (1,873 tokens, preserved)"
+Hermes Agent,I,native,16839,3,3/3,yes,16839;23624;10541,2,2026-12-26,deepseek/deepseek-v4-flash,v2,openrouter-key-record,
